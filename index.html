@@ -3,92 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Patrick Kamanda | Network Security & Linux Engineer</title>
+<title>Kamanda Pat | Network Security & Linux Engineer</title>
 <style>
-* {margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0a0f1e;color:#fff;line-height:1.6}
-a{color:#00d4ff;text-decoration:none}
-.container{max-width:1000px;margin:auto;padding:20px}
-header{text-align:center;padding:70px 20px;background:linear-gradient(135deg,#0a0f1e,#0e2a4a)}
-header h1{font-size:42px}
-header h2{color:#00d4ff;font-weight:400;margin:10px 0;font-size:22px}
-header p{color:#ccc;max-width:600px;margin:15px auto}
-.btn{display:inline-block;background:#00d4ff;color:#000;padding:12px 25px;border-radius:30px;font-weight:bold;margin:10px 5px}
-.btn2{background:transparent;border:2px solid #00d4ff;color:#fff}
-section{padding:50px 0}
-h3{font-size:28px;margin-bottom:20px;border-left:5px solid #00d4ff;padding-left:12px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{background:#1a2340;padding:8px 16px;border-radius:20px;font-size:14px;border:1px solid #2a3a65}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.card{background:#131c33;padding:22px;border-radius:12px;border:1px solid #243155}
-.card h4{color:#00d4ff;margin-bottom:8px}
-.card p{color:#ccc;font-size:14px}
-.card span{font-size:12px;background:#00d4ff22;color:#00d4ff;padding:4px 10px;border-radius:20px;display:inline-block;margin-top:10px}
-footer{text-align:center;padding:30px;background:#080d1a;color:#888}
-@media(max-width:700px){.grid{grid-template-columns:1fr} header h1{font-size:32px}}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0a0f1e;color:#e2e8f0;overflow-x:hidden}
+header{background:linear-gradient(135deg,#0ea5e9,#7c3aed,#db2777);padding:60px 20px;text-align:center;animation:slideDown 1s ease}
+@keyframes slideDown{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+header h1{font-size:42px;color:white;animation:fadeIn 1.5s}
+header p{font-size:18px;margin:10px 0;color:#e0f2fe}
+.btn{display:inline-block;background:white;color:#0f172a;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;transition:.3s}
+.btn:hover{transform:scale(1.1);box-shadow:0 10px 30px rgba(255,255,255,.4)}
+section{max-width:1100px;margin:40px auto;padding:0 20px}
+h2{font-size:28px;margin-bottom:20px;color:#38bdf8;border-left:5px solid #38bdf8;padding-left:12px;animation:fadeIn 1s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#1e293b;padding:22px;border-radius:15px;border:1px solid #334155;transition:.3s;animation:pop .6s ease}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.card:hover{transform:translateY(-8px) scale(1.02);border-color:#38bdf8;box-shadow:0 15px 35px rgba(56,189,248,.3)}
+.card h3{color:#facc15;font-size:18px;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.6;color:#cbd5e1}
+.card span{display:inline-block;background:#0f172a;color:#38bdf8;padding:5px 10px;border-radius:20px;font-size:12px;margin:8px 5px 0 0}
+.skill{display:inline-block;background:#1e293b;border:1px solid #38bdf8;color:white;padding:8px 16px;border-radius:20px;margin:5px;font-size:14px;transition:.3s}
+.skill:hover{background:#38bdf8;color:#0f172a;transform:scale(1.1)}
+footer{text-align:center;padding:30px;color:#94a3b8}
+.badge{background:#f59e0b;color:black;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
 </style>
 </head>
 <body>
+
 <header>
-<div class="container">
-<h1>Patrick Kamanda</h1>
-<h2>Network Security and Linux Engineer</h2>
-<p>IT Operations professional focused on Linux Administration, Network Security, Automation and Monitoring. Building secure, reliable infrastructure on RHEL, CentOS, Cisco and Splunk.</p>
-<a class="btn" href="mailto:kamandapat01@gmail.com">Contact Me</a>
-<a class="btn btn2" href="https://www.linkedin.com/in/patrick-kamanda-a21337186" target="_blank">LinkedIn</a>
-</div>
+<h1>Kamanda Pat</h1>
+<p>Network Security & Linux Engineer | Euless, Texas</p>
+<p>Packet Tracer • Cisco • Linux • MySQL • Kali Linux • Security</p>
+<a class="btn" href="mailto:kamandapat01@gmail.com">📧 Contact Me</a>
+<a class="btn" href="https://www.linkedin.com/in/kamanda-pat-4a4a25348">🔗 LinkedIn</a>
 </header>
 
-<div class="container">
 <section>
-<h3>About Me</h3>
-<p>I am a Network Security and Linux Engineer with hands-on experience in IT Operations, Linux system administration, network engineering and security monitoring. I work in lab and production environments to harden servers, automate tasks, monitor logs and secure networks.</p>
+<h2>About Me</h2>
+<p style="line-height:1.8">I am a Network Security and Linux Engineer with hands-on labs in Cisco Packet Tracer, Linux Administration, MySQL Database, and Kali Linux Security. I build secure enterprise networks from scratch - VLANs to BGP, VPNs to Firewalls - and harden Linux servers for real-world IT operations.</p>
 </section>
 
 <section>
-<h3>Skills</h3>
-<div class="skills">
-<span class="skill">RHEL 9 / CentOS / Ubuntu</span>
-<span class="skill">Bash Scripting</span>
-<span class="skill">Linux Hardening</span>
-<span class="skill">Splunk</span>
-<span class="skill">Wazuh</span>
-<span class="skill">Cisco IOS</span>
-<span class="skill">VLAN / STP / OSPF / BGP</span>
+<h2>🛠️ Skills</h2>
+<span class="skill">Cisco Packet Tracer</span>
+<span class="skill">VLAN / Trunking</span>
+<span class="skill">STP / RSTP</span>
+<span class="skill">Static Routing</span>
+<span class="skill">RIP / EIGRP / OSPF / BGP</span>
 <span class="skill">IPSec & SSL VPN</span>
-<span class="skill">Firewall</span>
-<span class="skill">Apache / LVM / Backups</span>
- <span class="skill">MySQL</span>
-<span class="skill">Database Administration</span>
+<span class="skill">NAT / ACL / Firewall</span>
+<span class="skill">RHEL 9 / Ubuntu</span>
+<span class="skill">Bash Automation</span>
+<span class="skill">MySQL / Ubuntu</span>
+<span class="skill">Kali Linux</span>
+<span class="skill">Wazuh / Splunk</span>
 <span class="skill">VMware / VirtualBox</span>
-<span class="skill">Active Directory</span>
-</div>
 </section>
 
 <section>
-<h3>Projects</h3>
+<h2>📡 Cisco Packet Tracer - Networking Projects</h2>
 <div class="grid">
-<div class="card"><h4>1. RHEL Server Hardening & Automation</h4><p>Automated CIS hardening, user auditing, log rotation and disk alerts with Bash on RHEL. Reduced manual checks by 80%.</p><span>RHEL • Bash • SELinux</span></div>
-<div class="card"><h4>2. Splunk Log Monitoring Lab</h4><p>Deployed Splunk Enterprise + Universal Forwarder on Ubuntu, CentOS and Windows 11. Centralized syslog, auth and Windows logs for real-time search and alerting.</p><span>Splunk • Ubuntu • CentOS • Windows</span></div>
-<div class="card"><h4>3. LVM + Apache Web Server + Backup</h4><p>Configured RHEL 9 with LVM partitioning, Apache, firewalld and SELinux. Automated backups with cron + rsync.</p><span>RHEL 9 • Apache • LVM</span></div>
-<div class="card"><h4>4. Wazuh Monitoring</h4><p>Deployed Wazuh for intrusion detection, file integrity monitoring and vulnerability detection.</p><span>Wazuh • Security Monitoring</span></div>
-<div class="card"><h4>5. VLANs Project - Cisco</h4><p>Designed and configured VLANs, trunking and inter-VLAN routing on Cisco switches to segment network traffic.</p><span>Cisco • VLAN • Trunking</span></div>
-<div class="card"><h4>6. Spanning Tree - Cisco</h4><p>Implemented STP, RSTP and PortFast to prevent loops and ensure high availability.</p><span>STP • RSTP • Cisco</span></div>
-<div class="card"><h4>7. OSPF Routing</h4><p>Configured OSPF single-area, 2 areas and multi-area designs, route summarization and redistribution.</p><span>OSPF • Cisco</span></div>
-<div class="card"><h4>8. BGP Routing</h4><p>Configured eBGP / iBGP peering, path selection and route filtering for enterprise edge connectivity.</p><span>BGP • Routing</span></div>
-<div class="card"><h4>9. VPN - IPSec & SSL</h4><p>Built site-to-site IPSec VPN and SSL remote-access VPN for secure remote connectivity.</p><span>IPSec • SSL VPN</span></div>
-<div class="card"><h4>10. Firewall Configuration</h4><p>Configured firewall rules, NAT, ACLs and zone-based policies to secure internal and perimeter networks.</p><span>Firewall • NAT • ACL</span></div>
- <div class="card"><h4>11. MySQL Database Administration</h4><p>Installed and configured MySQL on Linux, created databases, users and privileges. Managed backups with mysqldump, restored data and optimized queries for performance.</p><span>MySQL • Linux • Backup & Recovery</span></div> 
+
+<div class="card"><h3>1. VLANs & Inter-VLAN Routing</h3><p>Created multiple VLANs for HR, IT, Sales. Configured SVI and Router-on-a-Stick for inter-VLAN communication. Isolated broadcast domains for security.</p><span>Cisco</span><span>VLAN</span><span>Packet Tracer</span></div>
+
+<div class="card"><h3>2. Trunking - 802.1Q</h3><p>Configured trunk ports between switches, allowed specific VLANs, set native VLAN. Verified with show interfaces trunk.</p><span>Trunking</span><span>802.1Q</span></div>
+
+<div class="card"><h3>3. Spanning Tree - STP / RSTP</h3><p>Prevented loops with STP, configured Root Bridge, PortFast, BPDU Guard. Tested link failure and fast convergence with RSTP.</p><span>STP</span><span>RSTP</span><span>Loop Prevention</span></div>
+
+<div class="card"><h3>4. Static Routing</h3><p>Configured static routes, default routes and floating static routes for backup. Verified connectivity across 3 routers.</p><span>Static Routing</span></div>
+
+<div class="card"><h3>5. RIP - Routing Information Protocol</h3><p>Configured RIPv2, auto-summary off, passive interfaces. Tested route updates and convergence.</p><span>RIP v2</span></div>
+
+<div class="card"><h3>6. EIGRP</h3><p>Configured EIGRP AS 100, network statements, K-values, load balancing and authentication. Verified neighbor adjacency.</p><span>EIGRP</span></div>
+
+<div class="card"><h3>7. OSPF - Single Area</h3><p>Configured OSPF Area 0, Router ID, DR/BDR election, passive interfaces. Verified LSDB and routing table.</p><span>OSPF</span><span>Area 0</span></div>
+
+<div class="card"><h3>8. OSPF - Two Areas</h3><p>Built multi-area OSPF with Area 0 backbone + Area 1. Configured ABR, inter-area route summarization.</p><span>OSPF</span><span>Multi-Area</span></div>
+
+<div class="card"><h3>9. OSPF - Multiple Areas</h3><p>Designed enterprise OSPF with Area 0, 1, 2, 3. Configured stub areas, virtual-links, and route filtering for scalability.</p><span>OSPF</span><span>Enterprise</span></div>
+
+<div class="card"><h3>10. BGP - Border Gateway Protocol</h3><p>Configured eBGP between AS 100 and AS 200, iBGP inside AS. Advertised networks, used route-maps and prefix-lists.</p><span>BGP</span><span>eBGP / iBGP</span></div>
+
+<div class="card"><h3>11. VPN - IPSec & SSL VPN</h3><p>Site-to-Site IPSec VPN between two branches with IKE, transform-set, crypto map. Configured SSL VPN for remote users.</p><span>IPSec</span><span>SSL VPN</span></div>
+
+<div class="card"><h3>12. NAT - Network Address Translation</h3><p>Configured Static NAT, Dynamic NAT and PAT overload. Allowed LAN users to access internet with one public IP.</p><span>NAT</span><span>PAT</span></div>
+
+<div class="card"><h3>13. Firewall & ACLs</h3><p>Configured Standard, Extended and Named ACLs. Blocked unwanted traffic, allowed HTTP/HTTPS/DNS only. Secured VTY with ACL.</p><span>ACL</span><span>Firewall</span><span>Security</span></div>
+
 </div>
 </section>
 
 <section>
-<h3>Contact</h3>
-<p>Email: <a href="mailto:kamandapat01@gmail.com">kamandapat01@gmail.com</a><br>
-LinkedIn: <a href="https://www.linkedin.com/in/patrick-kamanda-a21337186" target="_blank">Patrick Kamanda</a><br>
-Location: Euless, Texas - Open to Remote / Hybrid</p>
-</section>
+<h2>🐧 Linux System Administration</h2>
+<div class="grid">
+<div class="card"><h3>14. RHEL 9 Server Hardening & Automation</h3><p>Hardened RHEL 9, created users/groups, set permissions, configured firewalld, SELinux, cron jobs and Bash automation scripts.</p><span>RHEL 9</span><span>Bash</span><span>Security</span></div>
+<div class="card"><h3>15. Ubuntu Server - LVM + Apache + Backup</h3><p>Configured LVM, installed Apache, hosted website, automated backup with rsync and cron. Monitored logs and disk usage.</p><span>Ubuntu</span><span>LVM</span><span>Apache</span></div>
+<div class="card"><h3>16. Splunk & Wazuh Monitoring</h3><p>Installed Splunk Universal Forwarder on Ubuntu/CentOS/Windows. Deployed Wazuh agent for IDS, FIM and vulnerability detection.</p><span>Splunk</span><span>Wazuh</span><span>SOC</span></div>
 </div>
-<footer>© 2026 Patrick Kamanda - Built with HTML & GitHub Pages</footer>
+</section>
+
+<section>
+<h2>🗄️ Database Administration - MySQL on Ubuntu</h2>
+<div class="grid">
+<div class="card"><h3>17. MySQL Database Administration</h3><p>Installed MySQL on Ubuntu, created databases, tables, users and privileges. Managed backups with mysqldump, restored data, optimized slow queries, configured remote access securely.</p><span>MySQL</span><span>Ubuntu</span><span>Backup & Recovery</span></div>
+</div>
+</section>
+
+<section>
+<h2>🛡️ Kali Linux - Hacking Labs & Network Security</h2>
+<div class="grid">
+<div class="card"><h3>18. Kali Linux - Ethical Hacking Labs</h3><p>Used Nmap for network discovery, Wireshark for packet analysis, Hydra for password testing in lab, Metasploit for vulnerability testing on own VMs. Practiced hardening to defend against attacks.</p><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Pen Testing</span></div>
+<div class="card"><h3>19. Network Security Lab</h3><p>Performed port scanning, banner grabbing, vulnerability scanning. Configured firewall rules and IDS to block attacks. Documented findings and remediation.</p><span>Security</span><span>IDS</span><span>Firewall</span></div>
+</div>
+</section>
+
+<section>
+<h2>📞 Contact</h2>
+<p>Email: kamandapat01@gmail.com<br>Location: Euless, Texas<br>Portfolio: https://1964-king.github.io<br>LinkedIn: linkedin.com/in/kamanda-pat-4a4a25348</p>
+</section>
+
+<footer>© 2026 Kamanda Pat | Built with Packet Tracer, Linux & Security Passion</footer>
 </body>
 </html>
